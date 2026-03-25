@@ -1,0 +1,4 @@
+JSON file report
+File: sample.json
+Key-value pairs count: 3
+File size: 54 bytes

@@ -1,0 +1,4 @@
+Text file report
+File: sample.txt
+Words count: 10
+File size: 64 bytes
